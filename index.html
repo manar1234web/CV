@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Manar Alsubaihi Website</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="top-bar">
+		<div class="brand-mark" title="Manar Alsubaihi">
+			<svg class="brand-logo" width="38" height="38" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Manar Logo">
+				<path d="M 88 50 A 38 38 0 1 0 12 52" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" opacity="0.9"></path>
+				<path d="M 12 52 A 38 38 0 0 0 88 50" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.45"></path>
+				<path d="M 33 67 V 33 L 50 63 L 67 33 V 67" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path>
+				<circle cx="50" cy="76" r="3.4" fill="currentColor"></circle>
+			</svg>
+		</div>
+
+		<nav class="top-nav" id="top-nav-en" aria-label="Primary Navigation">
+			<ul>
+				<li><a href="#about-me">About Me</a></li>
+				<li><a href="#education">Education</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#certifications">Certifications</a></li>
+				<li><a href="#contact-me">Contact Me</a></li>
+			</ul>
+		</nav>
+
+		<nav class="top-nav" id="top-nav-ar" aria-label="التنقل الرئيسي" style="display: none;">
+			<ul>
+				<li><a href="#ar-about">نبذة عني</a></li>
+				<li><a href="#ar-education">التعليم</a></li>
+				<li><a href="#ar-projects">المشاريع</a></li>
+				<li><a href="#ar-skills">المهارات</a></li>
+				<li><a href="#ar-certifications">الشهادات</a></li>
+				<li><a href="#ar-contact">تواصل معي</a></li>
+			</ul>
+		</nav>
+
+		<div class="side-controls">
+			<button type="button" id="lang-btn">العربية</button>
+			<button type="button" id="theme-btn" title="Dark Mode"></button>
+		</div>
+	</div>
+
+	<button type="button" id="scroll-top-btn" title="العودة للأعلى">↑</button>
+
+	<div id="cv-container">
+		<!-- النسخة الإنجليزية -->
+		<div id="en-version" lang="en" dir="ltr">
+			<header class="hero-clean">
+				<div class="hero-badge">Computer Science • Software Development &amp; Cybersecurity</div>
+				<h1>Welcome to my portfolio!</h1>
+				<p class="hero-lead">
+					Hi, I'm Manar Abdulkarim Alsubaihi — a Computer Science student at Shaqra University, College of Computer and Information Technology, passionate about software development, database systems, and cybersecurity.
+				</p>
+			</header>
+
+			<main>
+				<section id="about-me">
+					<h2>About Me</h2>
+					<p class="section-subtitle">My background, technical interests, and development goals.</p>
+					<p>
+						I am a Computer Science student at Shaqra University with a strong interest in software development, database design, and cybersecurity. I enjoy building practical applications, exploring different technologies, and developing solutions through structured problem-solving and clean code. I aim to continuously expand my technical skills and apply cybersecurity principles to build reliable and secure digital solutions.
+					</p>
+				</section>
+
+				<section>
+					<img
+						src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600"
+						alt="Certificate"
+						class="certificate-image"
+					>
+				</section>
+
+				<section id="education">
+					<h2>Education</h2>
+					<p class="section-subtitle">My academic background and university enrollment.</p>
+					<table>
+						<thead>
+							<tr>
+								<th>Degree / Major</th>
+								<th>Institution</th>
+								<th>Status</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Bachelor of Science in Computer Science</td>
+								<td>Shaqra University – College of Computer and Information Technology</td>
+								<td>Currently Enrolled</td>
+							</tr>
+						</tbody>
+					</table>
+				</section>
+
+				<section id="projects">
+					<h2>Projects</h2>
+					<p class="section-subtitle">Seven selected GitHub projects covering machine learning, databases, algorithms, data analysis, and application development.</p>
+					<div class="projects-grid">
+						<div class="project-item">
+							<div class="project-top">
+								<h3>1. Wastify</h3>
+							</div>
+							<p>Waste classification machine learning project that compares SVC and Decision Tree models using image features, with a web interface built using Flask.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>Machine Learning</span>
+								<span>Flask</span>
+							</div>
+							<a href="https://github.com/manar1234web/wastify" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>2. Exam Scheduler</h3>
+							</div>
+							<p>An exam scheduling assistant built with Python using Constraint Satisfaction Problem (CSP) modeling, Backtracking Search, the MRV heuristic, and a bilingual Streamlit interface.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>CSP</span>
+								<span>Streamlit</span>
+							</div>
+							<a href="https://github.com/manar1234web/EXAM-SCHEDULER" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>3. Craft &amp; Create</h3>
+							</div>
+							<p>A centralized management system for a Maker &amp; Creator Hub, developed using MySQL. It features EERD modeling, database triggers, stored procedures, and a three-tier architecture.</p>
+							<div class="project-tags">
+								<span>MySQL</span>
+								<span>EERD</span>
+								<span>3-Tier Architecture</span>
+							</div>
+							<a href="https://github.com/manar1234web/Craft-Create" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>4. EasyA+</h3>
+							</div>
+							<p>A conceptual study assistant platform featuring system design diagrams, interface descriptions, and structured database architecture.</p>
+							<div class="project-tags">
+								<span>System Design</span>
+								<span>Database Design</span>
+								<span>UI Documentation</span>
+							</div>
+							<a href="https://github.com/manar1234web/Easy-APlus" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>5. Flights Analysis</h3>
+							</div>
+							<p>A data analysis and visualization project exploring the 2013 New York flights dataset using Python data analysis libraries and visualization tools.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>Data Analysis</span>
+								<span>Data Visualization</span>
+							</div>
+							<a href="https://github.com/manar1234web/flights_analysis" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>6. Project Selection Under a Budget</h3>
+							</div>
+							<p>A project selection and decision-making application focused on choosing projects under budget constraints using structured algorithmic logic.</p>
+							<div class="project-tags">
+								<span>Algorithms</span>
+								<span>Optimization</span>
+							</div>
+							<a href="https://github.com/manar1234web/PROJECT-SELECTION-UNDER-A-BUDGET-" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>7. Memory Matching Game</h3>
+							</div>
+							<p>An interactive 4×4 memory matching game developed using Python 3 and tkinter, featuring attempt tracking and a 60-second countdown timer.</p>
+							<div class="project-tags">
+								<span>Python 3</span>
+								<span>tkinter</span>
+								<span>Game Development</span>
+							</div>
+							<a href="https://github.com/manar1234web/MemoryMatchingGame.py" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+						</div>
+					</div>
+				</section>
+
+				<section id="skills">
+					<h2>Skills</h2>
+					<p class="section-subtitle">Programming languages, databases, frameworks, and development tools.</p>
+					<div class="info-cards-grid">
+						<div class="info-box">
+							<h3>Programming Languages</h3>
+							<p>Python · Java · SQL · HTML</p>
+							<span class="accent-pill">Languages</span>
+						</div>
+						<div class="info-box">
+							<h3>Databases</h3>
+							<p>MySQL · T-SQL</p>
+							<span class="accent-pill">Data</span>
+						</div>
+						<div class="info-box">
+							<h3>Frameworks &amp; Technologies</h3>
+							<p>Flask · Streamlit</p>
+							<span class="accent-pill">Frameworks</span>
+						</div>
+						<div class="info-box">
+							<h3>Tools &amp; Platforms</h3>
+							<p>Git · GitHub · Visual Studio Code · PyCharm · Apache NetBeans</p>
+							<span class="accent-pill">Workflow</span>
+						</div>
+					</div>
+				</section>
+
+				<section id="certifications">
+					<h2>Certifications &amp; Credentials</h2>
+					<p class="section-subtitle">Professional training courses and verified credentials.</p>
+					<div class="info-cards-grid">
+						<a href="https://www.netacad.com/recognitions/verify/7bea2d63-87de-4a84-94ee-897fab04e522" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>HTML Essentials</h3>
+								<p class="issuer-row">
+									<img src="images.jpg" alt="Cisco logo" class="issuer-logo">
+									<span>Cisco Networking Academy</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/926921d2-f098-40fe-9891-9b65606d75f8" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Python Programming with Red Hat</h3>
+								<p class="issuer-row">
+									<img src="Red_Hat_logo.svg.webp" alt="Red Hat logo" class="issuer-logo">
+									<span>Red Hat</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/21e11044-141a-4aab-990b-d0affe48c893" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Red Hat System Administration I</h3>
+								<p class="issuer-row">
+									<img src="Red_Hat_logo.svg.webp" alt="Red Hat logo" class="issuer-logo">
+									<span>Red Hat</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/881fa34a-5d4d-4eed-aa84-7bb76b11eec9" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Governance, Risk, Compliance, and Data Privacy</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/0050b253-1b24-48c6-8152-faf3fac5b43c" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Vulnerability Management</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/25fde096-50c4-4445-adac-e6a4c000f9ac" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>System and Network Security</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/da76db95-1582-473f-8396-cf693996d1cb" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Cloud Security</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/7389b5d0-da7f-41a9-8418-3d071208a93d" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Code Generation and Optimization Using IBM Granite</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/2a0868ee-0a9d-427e-8501-ac2cd0d8fd12" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Artificial Intelligence Fundamentals with Capstone Project</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="IBM logo" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://learn.samai.futurex.sa/mod/customcert/verify_certificate.php?code=Mx2BPGKVgQ&qrcode=1" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Course: AI Principles</h3>
+								<p class="issuer-row">
+									<img src="sdaia_ksa_logo.jpg" alt="SDAIA logo" class="issuer-logo">
+									<span>SDAIA</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+
+						<a href="https://learn.samai.futurex.sa/mod/customcert/verify_certificate.php?code=LmxLmPa89I&qrcode=1" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Course: AI Concepts and Advanced Applications</h3>
+								<p class="issuer-row">
+									<img src="sdaia_ksa_logo.jpg" alt="SDAIA logo" class="issuer-logo">
+									<span>SDAIA</span>
+								</p>
+								<span class="accent-pill">Verify Certificate ↗</span>
+							</div>
+						</a>
+					</div>
+				</section>
+
+				<section id="contact-me">
+					<h2>Contact Me</h2>
+					<p class="section-subtitle">Feel free to connect with me through the following platforms.</p>
+					<div class="contact-icons">
+						<a href="mailto:cs.m89723@gmail.com" class="contact-icon-btn" title="Email" aria-label="Email">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="2" y="4" width="20" height="16" rx="2"></rect>
+								<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+							</svg>
+						</a>
+
+						<a href="https://www.linkedin.com/in/manar-alsubaihi-165959455/" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" title="LinkedIn" aria-label="LinkedIn">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+								<rect x="2" y="9" width="4" height="12"></rect>
+								<circle cx="4" cy="4" r="2"></circle>
+							</svg>
+						</a>
+
+						<a href="https://github.com/manar1234web" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" title="GitHub" aria-label="GitHub">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+								<path d="M9 18c-4.51 2-5-2-7-2"></path>
+							</svg>
+						</a>
+					</div>
+				</section>
+			</main>
+
+			<footer>
+				<p>&copy; 2026 Manar Abdulkarim Alsubaihi. All rights reserved.</p>
+			</footer>
+		</div>
+
+		<!-- النسخة العربية -->
+		<div id="ar-version" lang="ar" dir="rtl" style="display: none;">
+			<header class="hero-clean">
+				<div class="hero-badge">علوم الحاسب • تطوير البرمجيات والأمن السيبراني</div>
+				<h1>أهلًا وسهلًا بكم في ملفي الشخصي</h1>
+				<p class="hero-lead">
+					أنا منار عبدالكريم الصبيحي — طالبة علوم حاسب في جامعة شقراء، كلية الحاسب الآلي وتقنية المعلومات، مهتمة بتطوير البرمجيات وقواعد البيانات والأمن السيبراني.
+				</p>
+			</header>
+
+			<main>
+				<section id="ar-about">
+					<h2>نبذة عني</h2>
+					<p class="section-subtitle">خلفيتي الأكاديمية، واهتماماتي التقنية، وأهدافي في التطوير.</p>
+					<p>
+						أنا طالبة علوم حاسب في جامعة شقراء، ولدي اهتمام بتطوير البرمجيات وتصميم قواعد البيانات والأمن السيبراني. أستمتع ببناء تطبيقات عملية، واستكشاف التقنيات المختلفة، وتطوير الحلول من خلال التفكير المنظم وكتابة أكواد واضحة. وأسعى باستمرار إلى تطوير مهاراتي التقنية وتطبيق مبادئ الأمن السيبراني لبناء حلول رقمية موثوقة وآمنة.
+					</p>
+				</section>
+
+				<section>
+					<img
+						src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600"
+						alt="شهادة"
+						class="certificate-image"
+					>
+				</section>
+
+				<section id="ar-education">
+					<h2>التعليم</h2>
+					<p class="section-subtitle">مسيرتي الأكاديمية والجهة التعليمية.</p>
+					<table>
+						<thead>
+							<tr>
+								<th>الدرجة / التخصص</th>
+								<th>الجهة التعليمية</th>
+								<th>الحالة</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>بكالوريوس علوم الحاسب</td>
+								<td>جامعة شقراء – كلية الحاسب الآلي وتقنية المعلومات</td>
+								<td>طالبة جامعية</td>
+							</tr>
+						</tbody>
+					</table>
+				</section>
+
+				<section id="ar-projects">
+					<h2>المشاريع</h2>
+					<p class="section-subtitle">سبعة مشاريع على GitHub تشمل تعلم الآلة، وقواعد البيانات، والخوارزميات، وتحليل البيانات، وتطوير التطبيقات.</p>
+					<div class="projects-grid">
+						<div class="project-item">
+							<div class="project-top">
+								<h3>1. Wastify</h3>
+							</div>
+							<p>مشروع لتصنيف النفايات باستخدام تعلم الآلة، يقارن بين نموذجي SVC وDecision Tree بالاعتماد على خصائص الصور، مع واجهة ويب مطورة باستخدام Flask.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>تعلم الآلة</span>
+								<span>Flask</span>
+							</div>
+							<a href="https://github.com/manar1234web/wastify" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>2. Exam Scheduler</h3>
+							</div>
+							<p>مساعد لجدولة الاختبارات مطور بلغة Python، يعتمد على نمذجة مسائل إرضاء القيود (CSP)، وخوارزمية البحث بالتراجع (Backtracking)، والاستدلال MRV، مع واجهة تفاعلية ثنائية اللغة باستخدام Streamlit.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>CSP</span>
+								<span>Streamlit</span>
+							</div>
+							<a href="https://github.com/manar1234web/EXAM-SCHEDULER" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>3. Craft &amp; Create</h3>
+							</div>
+							<p>نظام مركزي لإدارة ملتقى الحرفيين والمبدعين باستخدام MySQL، يتضمن نمذجة قواعد البيانات EERD، والمحفزات (Triggers)، والإجراءات المخزنة (Stored Procedures)، وبنية معمارية ثلاثية الطبقات.</p>
+							<div class="project-tags">
+								<span>MySQL</span>
+								<span>EERD</span>
+								<span>3-Tier Architecture</span>
+							</div>
+							<a href="https://github.com/manar1234web/Craft-Create" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>4. EasyA+</h3>
+							</div>
+							<p>منصة مساعدة دراسية تتضمن مخططات تصميم النظام، ووصف الواجهات، وهيكلة منظمة لقاعدة البيانات.</p>
+							<div class="project-tags">
+								<span>تصميم الأنظمة</span>
+								<span>تصميم قواعد البيانات</span>
+								<span>توثيق الواجهات</span>
+							</div>
+							<a href="https://github.com/manar1234web/Easy-APlus" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>5. Flights Analysis</h3>
+							</div>
+							<p>مشروع لتحليل البيانات والتصور البصري لبيانات رحلات نيويورك لعام 2013، باستخدام مكتبات تحليل البيانات وأدوات التصور البصري في Python.</p>
+							<div class="project-tags">
+								<span>Python</span>
+								<span>تحليل البيانات</span>
+								<span>التصور البصري</span>
+							</div>
+							<a href="https://github.com/manar1234web/flights_analysis" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>6. Project Selection Under a Budget</h3>
+							</div>
+							<p>مشروع لاختيار المشاريع وترتيب أولوياتها ضمن قيود الميزانية، بالاعتماد على منطق خوارزمي منظم لاتخاذ قرارات الاختيار.</p>
+							<div class="project-tags">
+								<span>الخوارزميات</span>
+								<span>التحسين</span>
+							</div>
+							<a href="https://github.com/manar1234web/PROJECT-SELECTION-UNDER-A-BUDGET-" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+
+						<div class="project-item">
+							<div class="project-top">
+								<h3>7. Memory Matching Game</h3>
+							</div>
+							<p>لعبة تفاعلية لمطابقة الذاكرة بشبكة 4×4، مطورة باستخدام Python 3 ومكتبة tkinter، وتتضمن عدادًا للمحاولات ومؤقتًا تنازليًا لمدة 60 ثانية.</p>
+							<div class="project-tags">
+								<span>Python 3</span>
+								<span>tkinter</span>
+								<span>تطوير الألعاب</span>
+							</div>
+							<a href="https://github.com/manar1234web/MemoryMatchingGame.py" target="_blank" rel="noopener noreferrer" class="project-link">عرض المشروع على GitHub ↗</a>
+						</div>
+					</div>
+				</section>
+
+				<section id="ar-skills">
+					<h2>المهارات</h2>
+					<p class="section-subtitle">لغات البرمجة، وقواعد البيانات، وأطر العمل، وأدوات التطوير.</p>
+					<div class="info-cards-grid">
+						<div class="info-box">
+							<h3>لغات البرمجة</h3>
+							<p>Python · Java · SQL · HTML</p>
+							<span class="accent-pill">الأساسيات</span>
+						</div>
+						<div class="info-box">
+							<h3>قواعد البيانات</h3>
+							<p>MySQL · T-SQL</p>
+							<span class="accent-pill">البيانات</span>
+						</div>
+						<div class="info-box">
+							<h3>أطر العمل والتقنيات</h3>
+							<p>Flask · Streamlit</p>
+							<span class="accent-pill">أطر العمل</span>
+						</div>
+						<div class="info-box">
+							<h3>الأدوات والمنصات</h3>
+							<p>Git · GitHub · Visual Studio Code · PyCharm · Apache NetBeans</p>
+							<span class="accent-pill">بيئة العمل</span>
+						</div>
+					</div>
+				</section>
+
+				<section id="ar-certifications">
+					<h2>الشهادات والاعتمادات</h2>
+					<p class="section-subtitle">الدورات التدريبية والشهادات المعتمدة.</p>
+					<div class="info-cards-grid">
+						<a href="https://www.netacad.com/recognitions/verify/7bea2d63-87de-4a84-94ee-897fab04e522" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>HTML Essentials</h3>
+								<p class="issuer-row">
+									<img src="images.jpg" alt="شعار Cisco" class="issuer-logo">
+									<span>Cisco Networking Academy</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/926921d2-f098-40fe-9891-9b65606d75f8" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Python Programming with Red Hat</h3>
+								<p class="issuer-row">
+									<img src="Red_Hat_logo.svg.webp" alt="شعار Red Hat" class="issuer-logo">
+									<span>Red Hat</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/21e11044-141a-4aab-990b-d0affe48c893" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Red Hat System Administration I</h3>
+								<p class="issuer-row">
+									<img src="Red_Hat_logo.svg.webp" alt="شعار Red Hat" class="issuer-logo">
+									<span>Red Hat</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/881fa34a-5d4d-4eed-aa84-7bb76b11eec9" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Governance, Risk, Compliance, and Data Privacy</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/0050b253-1b24-48c6-8152-faf3fac5b43c" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Vulnerability Management</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/25fde096-50c4-4445-adac-e6a4c000f9ac" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>System and Network Security</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/da76db95-1582-473f-8396-cf693996d1cb" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Cloud Security</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/7389b5d0-da7f-41a9-8418-3d071208a93d" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Code Generation and Optimization Using IBM Granite</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://www.credly.com/badges/2a0868ee-0a9d-427e-8501-ac2cd0d8fd12" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Artificial Intelligence Fundamentals with Capstone Project</h3>
+								<p class="issuer-row">
+									<img src="IBM_logo.svg.webp" alt="شعار IBM" class="issuer-logo">
+									<span>IBM</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://learn.samai.futurex.sa/mod/customcert/verify_certificate.php?code=Mx2BPGKVgQ&qrcode=1" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Course: مبادئ الذكاء الاصطناعي</h3>
+								<p class="issuer-row">
+									<img src="sdaia_ksa_logo.jpg" alt="شعار سدايا" class="issuer-logo">
+									<span>سدايا</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+
+						<a href="https://learn.samai.futurex.sa/mod/customcert/verify_certificate.php?code=LmxLmPa89I&qrcode=1" target="_blank" rel="noopener noreferrer" class="info-link">
+							<div class="info-box">
+								<h3>Course: مفاهيم الذكاء الاصطناعي وتطبيقاته المتقدمة</h3>
+								<p class="issuer-row">
+									<img src="sdaia_ksa_logo.jpg" alt="شعار سدايا" class="issuer-logo">
+									<span>سدايا</span>
+								</p>
+								<span class="accent-pill">التحقق من الشهادة ↗</span>
+							</div>
+						</a>
+					</div>
+				</section>
+
+				<section id="ar-contact">
+					<h2>تواصل معي</h2>
+					<p class="section-subtitle">يسعدني التواصل عبر البريد الإلكتروني والمنصات التالية.</p>
+					<div class="contact-icons">
+						<a href="mailto:cs.m89723@gmail.com" class="contact-icon-btn" title="البريد الإلكتروني" aria-label="البريد الإلكتروني">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="2" y="4" width="20" height="16" rx="2"></rect>
+								<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+							</svg>
+						</a>
+
+						<a href="https://www.linkedin.com/in/manar-alsubaihi-165959455/" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" title="LinkedIn" aria-label="LinkedIn">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+								<rect x="2" y="9" width="4" height="12"></rect>
+								<circle cx="4" cy="4" r="2"></circle>
+							</svg>
+						</a>
+
+						<a href="https://github.com/manar1234web" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" title="GitHub" aria-label="GitHub">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+								<path d="M9 18c-4.51 2-5-2-7-2"></path>
+							</svg>
+						</a>
+					</div>
+				</section>
+			</main>
+
+			<footer>
+				<p>&copy; 2026 منار عبدالكريم الصبيحي. جميع الحقوق محفوظة.</p>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		var currentLang = "en";
+
+		function updateThemeButtonText() {
+			var body = document.body;
+			var themeBtn = document.getElementById("theme-btn");
+			var isDark = body.className.indexOf("dark-mode") !== -1;
+
+			if (!themeBtn) {
+				return;
+			}
+
+			if (isDark) {
+				themeBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+			} else {
+				themeBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+			}
+
+			if (currentLang === "ar") {
+				if (isDark) {
+					themeBtn.title = "الوضع الفاتح";
+				} else {
+					themeBtn.title = "الوضع الداكن";
+				}
+			} else {
+				if (isDark) {
+					themeBtn.title = "Light Mode";
+				} else {
+					themeBtn.title = "Dark Mode";
+				}
+			}
+		}
+
+		function toggleLanguage() {
+			var container = document.getElementById("cv-container");
+			var enDiv = document.getElementById("en-version");
+			var arDiv = document.getElementById("ar-version");
+			var topNavEn = document.getElementById("top-nav-en");
+			var topNavAr = document.getElementById("top-nav-ar");
+			var langBtn = document.getElementById("lang-btn");
+
+			if (currentLang === "en") {
+				container.insertBefore(arDiv, enDiv);
+				arDiv.style.display = "block";
+				enDiv.style.display = "none";
+				if (topNavEn) {
+					topNavEn.style.display = "none";
+				}
+				if (topNavAr) {
+					topNavAr.style.display = "flex";
+				}
+				langBtn.innerHTML = "English";
+				currentLang = "ar";
+			} else {
+				container.insertBefore(enDiv, arDiv);
+				enDiv.style.display = "block";
+				arDiv.style.display = "none";
+				if (topNavAr) {
+					topNavAr.style.display = "none";
+				}
+				if (topNavEn) {
+					topNavEn.style.display = "flex";
+				}
+				langBtn.innerHTML = "العربية";
+				currentLang = "en";
+			}
+
+			updateThemeButtonText();
+		}
+
+		function toggleTheme() {
+			var body = document.body;
+
+			if (body.className.indexOf("dark-mode") === -1) {
+				body.className = body.className ? body.className + " dark-mode" : "dark-mode";
+			} else {
+				body.className = body.className.replace("dark-mode", "").trim();
+			}
+
+			updateThemeButtonText();
+		}
+
+		function handleScrollTopVisibility() {
+			var topBtn = document.getElementById("scroll-top-btn");
+			var scrollPosition = window.scrollY || document.documentElement.scrollTop;
+
+			if (!topBtn) {
+				return;
+			}
+
+			if (scrollPosition > 250) {
+				topBtn.style.display = "block";
+			} else {
+				topBtn.style.display = "none";
+			}
+		}
+
+		function scrollToTop() {
+			window.scrollTo({
+				top: 0,
+				behavior: "smooth"
+			});
+		}
+
+		window.onload = function () {
+			var langBtn = document.getElementById("lang-btn");
+			var themeBtn = document.getElementById("theme-btn");
+			var topBtn = document.getElementById("scroll-top-btn");
+
+			langBtn.addEventListener("click", toggleLanguage);
+			themeBtn.addEventListener("click", toggleTheme);
+
+			if (topBtn) {
+				topBtn.addEventListener("click", scrollToTop);
+			}
+
+			window.addEventListener("scroll", handleScrollTopVisibility);
+			updateThemeButtonText();
+			handleScrollTopVisibility();
+		};
+	</script>
+</body>
+</html>
