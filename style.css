@@ -463,8 +463,8 @@ footer p {
 	display: none;
 	position: fixed;
 	bottom: 24px;
-	right: 24px;
-	left: auto;
+	left: 24px;
+	right: auto;
 	z-index: 1000;
 	width: 44px;
 	height: 44px;
@@ -477,6 +477,17 @@ footer p {
 	cursor: pointer;
 }
 
+/* في النسخة الإنجليزية ينتقل لليمين */
+body:has(#en-version:not([style*="display: none"])) #scroll-top-btn {
+	left: auto;
+	right: 24px;
+}
+
+#scroll-top-btn:hover {
+	background-color: #416B9B;
+	border-color: #416B9B;
+	color: #FFFFFF;
+}
 /* في النسخة العربية يظهر في اليسار */
 body:has(#ar-version:not([style*="display: none"])) #scroll-top-btn {
 	right: auto;
