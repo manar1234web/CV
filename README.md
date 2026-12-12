@@ -12,6 +12,6 @@ Interactive, responsive personal CV and portfolio website supporting both **Engl
 
 ## Built With
 - HTML5
-- CSS3
+- CSS
 - JavaScript
 - GitHub Pages
