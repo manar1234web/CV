@@ -477,6 +477,17 @@ footer p {
 	cursor: pointer;
 }
 
+/* في النسخة العربية يظهر في اليسار */
+body:has(#ar-version:not([style*="display: none"])) #scroll-top-btn {
+	right: auto;
+	left: 24px;
+}
+
+#scroll-top-btn:hover {
+	background-color: #416B9B;
+	border-color: #416B9B;
+	color: #FFFFFF;
+}
 /* في النسخة العربية ينتقل لليسار بعيدًا عن بداية النص */
 body:has(#ar-version[style*="block"]) #scroll-top-btn {
 	right: auto;
